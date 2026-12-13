@@ -1,0 +1,220 @@
+{
+  "title": "Aurora Christmas · 极光星尘",
+  "animation": {
+    "lakeBounceDuration": 2.55,
+    "lakeBounceCount": 3,
+    "lakeBounceHeight": 0.94,
+    "leapDuration": 0.95,
+    "leapHeight": 1.58,
+    "treeFormationDuration": 6.4,
+    "illuminationDuration": 1.35,
+    "giftFormationDuration": 1.8,
+    "fadeInDuration": 0.44
+  },
+  "camera": {
+    "fov": 42,
+    "openingDistance": 9.5,
+    "openingHeight": 0.78,
+    "desktop": {
+      "treeHeightFraction": 0.73,
+      "centerX": 0.365,
+      "centerY": 0.48
+    },
+    "portrait": {
+      "treeHeightFraction": 0.43,
+      "centerX": 0.5,
+      "centerY": 0.31
+    }
+  },
+  "rendering": {
+    "bloomStrength": 0.65,
+    "quality": "auto",
+    "mobileQuality": "ultra",
+    "maxPixelRatio": [
+      1,
+      1.15,
+      1.5,
+      1.8
+    ],
+    "downgradeBelowFPS": 29,
+    "upgradeAboveFPS": 56
+  },
+  "tree": {
+    "height": 8,
+    "radius": 3,
+    "base": 0.36,
+    "particleCount": 115000,
+    "rotationPeriod": 48,
+    "spiralTurns": 8,
+    "layers": 16,
+    "spiralWidth": 0.022,
+    "density": 1,
+    "opacity": 0.83,
+    "colors": [
+      "#28496e",
+      "#568aae",
+      "#a5dbed",
+      "#f2f5fc"
+    ]
+  },
+  "star": {
+    "size": 0.35,
+    "brightness": 1,
+    "color": "#ddf7ff",
+    "glow": "#82d9ff"
+  },
+  "gifts": {
+    "items": [
+      {
+        "position": [
+          -2.04,
+          0.34,
+          1.69
+        ],
+        "size": 0.52,
+        "color": "#813047",
+        "ribbon": "#e6bf7d",
+        "message": "愿你走过的每一段路，都有星光相伴。"
+      },
+      {
+        "position": [
+          -1.54,
+          0.24,
+          2.31
+        ],
+        "size": 0.34,
+        "color": "#235e55",
+        "ribbon": "#e3c088",
+        "message": "愿你在平常的日子，也能遇见小小的惊喜。"
+      },
+      {
+        "position": [
+          1.61,
+          0.33,
+          1.95
+        ],
+        "size": 0.48,
+        "color": "#3e477a",
+        "ribbon": "#edd096",
+        "message": "愿这个冬天，有人与你分享所有温暖。"
+      },
+      {
+        "position": [
+          1.08,
+          2.67,
+          1.36
+        ],
+        "size": 0.23,
+        "color": "#6c3d6e",
+        "ribbon": "#dab47c",
+        "message": "把一份好心情，悄悄藏进今天。"
+      }
+    ]
+  },
+  "sky": {
+    "zenith": "#05091b",
+    "horizon": "#203451",
+    "starCount": 6100,
+    "galaxyColor": "#838bb7",
+    "galaxyStrength": 0.115
+  },
+  "aurora": {
+    "mint": "#54e6b5",
+    "violet": "#8372d2",
+    "rose": "#c391bd",
+    "strength": 1.05,
+    "speed": 0.89,
+    "coronaColor": "#bfd8cb",
+    "coronaStrength": 0.49
+  },
+  "mountains": {
+    "height": 0.94,
+    "shadowColor": "#11243a",
+    "snowColor": "#8097b0",
+    "hazeColor": "#3d5169",
+    "shoreColor": "#101e2c",
+    "pineColor": "#0d1b25"
+  },
+  "water": {
+    "reflectionStrength": 0.8,
+    "rippleStrength": 1,
+    "color": "#071120",
+    "iceColor": "#a8d8ee",
+    "crownColor": "#d4c6a1",
+    "crownWaveSpeed": 4.3,
+    "crownWaveDuration": 3.8,
+    "impactSilver": "#d8e8f2",
+    "impactGold": "#e5bc7c"
+  },
+  "snow": {
+    "count": 310,
+    "color": "#b8dff0"
+  },
+  "letter": {
+    "title": "Merry Christmas",
+    "recipient": "TO:  朱嘉敏",
+    "body": "但愿这个冬天，爱与好运共存。\n\n在无法预料的未来里，\n我们平安就好，\n愿你心中有一颗永恒的太阳，\n也有一直陪伴你的好运。\n\n祝眉目舒展，顺问冬安！\n圣诞快乐！",
+    "titleFontFamily": "\"Pinyon Script\", \"Snell Roundhand\", Georgia, cursive",
+    "fontFamily": "\"Noel XiaoWei\", \"Songti SC\", \"Noto Serif CJK SC\", SimSun, serif",
+    "titleSize": 78,
+    "bodySize": 19,
+    "color": "#f5eddf",
+    "titleColor": "#ffe3b7",
+    "characterInterval": 0.066,
+    "flightDuration": 1.48,
+    "arcHeight": 0.14,
+    "recipientFontFamily": "\"Cormorant Garamond\", \"Noel Long Cang\", \"Songti SC\", SimSun, serif",
+    "recipientSize": 39,
+    "recipientColor": "#ffca85"
+  },
+  "envelope": {
+    "style": "fir",
+    "title": "冬日来信",
+    "date": "2026.12.25",
+    "signature": ""
+  },
+  "audio": {
+    "mode": "file",
+    "beatMap": "wham-1984",
+    "startOffset": 0,
+    "src": "./audio/wham-last-christmas.mp3",
+    "fileName": "Wham! — Last Christmas",
+    "volume": 0.48
+  },
+  "ornaments": {
+    "count": 19,
+    "goldFraction": 0.21,
+    "radius": 0.105,
+    "scarlet": "#dd283c",
+    "ruby": "#a11029",
+    "champagne": "#e5bb78",
+    "cap": "#bf995c"
+  },
+  "effects": {
+    "sparks": 4800,
+    "cometLength": 0.118,
+    "crownRadius": 2.42,
+    "gold": "#ffcb83",
+    "splashRadius": 1.15,
+    "trailSeconds": 0.48
+  },
+  "opening": {
+    "brand": "Aurora Noël",
+    "title": "Merry Christmas",
+    "message": "愿今夜的星光，落在你身旁。",
+    "fontFamily": "\"Cormorant Garamond\", \"Baskerville\", Georgia, serif",
+    "ivory": "#fff0d9",
+    "gold": "#e9bd87"
+  },
+  "crownFall": {
+    "particles": 24500,
+    "spread": 2.3,
+    "gold": "#ffd195",
+    "ice": "#a6deff"
+  },
+  "fireworks": {
+    "raysPerShell": 100,
+    "spread": 1,
+    "colors": ["#ff4069", "#ffcf70", "#41f0be", "#73d4ff", "#bd87ff", "#ff86c4"]
+  }
+}
